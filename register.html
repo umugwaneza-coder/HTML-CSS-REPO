@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | B&amp;A Advocates</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">B<b>&amp;</b>A Advocates</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Client portal</a></li>
+        <li><a href="staff-login.html">Staff portal</a></li>
+        <li><a class="cta" href="register.html" aria-current="page">Register</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h1>Create an account</h1>
+      <form action="login.html" method="get">
+        <label for="rn">Full name</label>
+        <input id="rn" type="text" required minlength="3" autocomplete="name">
+
+        <label for="re">Email</label>
+        <input id="re" type="email" required autocomplete="email">
+
+        <label for="rr">I am a</label>
+        <select id="rr" required><option value="">Choose...</option><option>Client</option><option>Advocate</option></select>
+
+        <label for="rp">Password</label>
+        <input id="rp" type="password" required pattern="(?=.*[A-Za-z])(?=.*[0-9]).{8,}" title="Use 8 or more characters with letters and numbers" autocomplete="new-password">
+        <p class="help">8+ characters with letters and numbers.</p>
+
+        <button class="btn dark" type="submit">Create account</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>Contact</h3>
+      <ul>
+        <li><a href="tel:+250788000000">+250 788 000 000</a></li>
+        <li><a href="mailto:info@baadvocates.rw">info@baadvocates.rw</a></li>
+        <li>KG 7 Ave, Kiyovu, Kigali</li>
+        <li>Mon &ndash; Fri, 8:00am &ndash; 5:00pm</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Navigation</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Client portal</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Practice areas</h3>
+      <ul>
+        <li>Corporate &amp; Commercial</li>
+        <li>Family &amp; Succession</li>
+        <li>Land &amp; Property</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Follow us</h3>
+      <ul>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">X (Twitter)</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p><strong>Disclaimer:</strong> This website gives general information about B&amp;A Advocates. Using it, or sending us a message, does not create an advocate-client relationship. Please call us to arrange a consultation.</p>
+    <p>&copy; 2026 B&amp;A Advocates. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

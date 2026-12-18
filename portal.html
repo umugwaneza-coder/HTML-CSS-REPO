@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard | B&amp;A Advocates</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">B<b>&amp;</b>A Advocates</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html" aria-current="page">Client portal</a></li>
+        <li><a href="staff-login.html">Staff portal</a></li>
+        <li><a class="cta" href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <div class="page-head">
+        <div><h1>Dashboard</h1><p style="margin:0;color:var(--mut)">Sample client (preview)</p></div>
+        <a class="btn" href="login.html">Log out</a>
+      </div>
+      <p class="note">This is a static preview with sample data. The plain HTML/CSS version has no database and no login check; the React version in the other folder has working forms and a data-driven dashboard.</p>
+
+      <div class="stats">
+        <div class="stat"><strong>3</strong>My cases</div>
+        <div class="stat"><strong>2</strong>Open cases</div>
+        <div class="stat"><strong>450,000 RWF</strong>Outstanding balance</div>
+        <div class="stat"><strong>3</strong>Documents</div>
+      </div>
+
+      <h2>My cases</h2>
+      <div class="tw">
+        <table>
+          <thead><tr><th>Case no.</th><th>Title</th><th>Advocate</th><th>Area</th><th>Status</th><th>Next hearing</th></tr></thead>
+          <tbody>
+            <tr><td>BA-2026-014</td><td>Kigali Heights lease dispute</td><td>Adv. Eric Bizimana</td><td>Land &amp; Property</td><td><span class="tag Open">Open</span></td><td>21 Oct 2026</td></tr>
+            <tr><td>BA-2026-009</td><td>Company registration and shareholder agreement</td><td>Adv. Eric Bizimana</td><td>Corporate</td><td><span class="tag Closed">Closed</span></td><td>&mdash;</td></tr>
+            <tr><td>BA-2026-017</td><td>Succession of estate, Nyarugenge</td><td>Adv. Aline Mukamana</td><td>Family &amp; Succession</td><td><span class="tag Open">Open</span></td><td>03 Nov 2026</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Invoices</h2>
+      <div class="tw">
+        <table>
+          <thead><tr><th>Invoice</th><th>Case</th><th>Amount</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>INV-231</td><td>BA-2026-014</td><td>450,000 RWF</td><td><span class="tag Unpaid">Unpaid</span></td></tr>
+            <tr><td>INV-198</td><td>BA-2026-009</td><td>800,000 RWF</td><td><span class="tag Paid">Paid</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>Contact</h3>
+      <ul>
+        <li><a href="tel:+250788000000">+250 788 000 000</a></li>
+        <li><a href="mailto:info@baadvocates.rw">info@baadvocates.rw</a></li>
+        <li>KG 7 Ave, Kiyovu, Kigali</li>
+        <li>Mon &ndash; Fri, 8:00am &ndash; 5:00pm</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Navigation</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Client portal</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Practice areas</h3>
+      <ul>
+        <li>Corporate &amp; Commercial</li>
+        <li>Family &amp; Succession</li>
+        <li>Land &amp; Property</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Follow us</h3>
+      <ul>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">X (Twitter)</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p><strong>Disclaimer:</strong> This website gives general information about B&amp;A Advocates. Using it, or sending us a message, does not create an advocate-client relationship. Please call us to arrange a consultation.</p>
+    <p>&copy; 2026 B&amp;A Advocates. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
